@@ -1,0 +1,121 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "theme-frost",
+  "type": "registry:theme",
+  "title": "Frost",
+  "description": "Frosted glass over a foggy aurora, as on authui.pro. Adds the glass, glass-popover, shadow-glossy and aurora utilities.",
+  "cssVars": {
+    "theme": {
+      "color-glass": "var(--glass)",
+      "color-glass-strong": "var(--glass-strong)",
+      "color-glass-border": "var(--glass-border)",
+      "color-glass-input": "var(--glass-input)"
+    },
+    "light": {
+      "radius": "0.625rem",
+      "background": "oklch(0.972 0.004 270)",
+      "foreground": "oklch(0.2 0.03 270)",
+      "card": "color-mix(in oklab, white 60%, transparent)",
+      "card-foreground": "oklch(0.2 0.03 270)",
+      "popover": "color-mix(in oklab, white 88%, transparent)",
+      "popover-foreground": "oklch(0.2 0.03 270)",
+      "primary": "oklch(0.22 0.04 270)",
+      "primary-foreground": "oklch(1 0 0)",
+      "secondary": "oklch(0.951 0.026 236.824)",
+      "secondary-foreground": "oklch(0.588 0.158 241.966)",
+      "muted": "color-mix(in oklab, var(--foreground) 5%, transparent)",
+      "muted-foreground": "oklch(0.442 0.017 285.786)",
+      "accent": "color-mix(in oklab, white 75%, transparent)",
+      "accent-foreground": "oklch(0.2 0.03 270)",
+      "destructive": "oklch(0.577 0.245 27.325)",
+      "border": "color-mix(in oklab, var(--foreground) 8%, transparent)",
+      "input": "color-mix(in oklab, var(--foreground) 10%, transparent)",
+      "ring": "oklch(0.22 0.04 270)",
+      "chart-1": "oklch(0.623 0.214 259.815)",
+      "chart-2": "oklch(0.585 0.233 277.117)",
+      "chart-3": "oklch(0.627 0.265 303.9)",
+      "chart-4": "oklch(0.673 0.182 276.935)",
+      "chart-5": "oklch(0.637 0.237 25.331)",
+      "glass": "color-mix(in oklab, white 55%, transparent)",
+      "glass-strong": "color-mix(in oklab, white 82%, transparent)",
+      "glass-border": "oklch(0.3 0.04 270 / 0.1)",
+      "glass-input": "color-mix(in oklab, white 60%, transparent)",
+      "glass-shadow": "inset 0 1px 0 rgb(255 255 255 / 0.9), 0 12px 32px -18px oklch(0.3 0.08 270 / 0.3)",
+      "glass-popover-shadow": "inset 0 1px 0 rgb(255 255 255 / 0.9), 0 20px 48px -16px oklch(0.3 0.08 270 / 0.35)",
+      "glossy-shadow": "inset 0 1px 0 rgb(255 255 255 / 0.22), 0 6px 16px -6px oklch(0.22 0.06 270 / 0.55)",
+      "aurora": "radial-gradient(42% 45% at 8% 4%, oklch(0.87 0.025 230 / 0.6), transparent 70%), radial-gradient(40% 48% at 92% 14%, oklch(0.87 0.025 300 / 0.55), transparent 70%), radial-gradient(48% 40% at 50% 100%, oklch(0.9 0.02 170 / 0.45), transparent 70%)"
+    },
+    "dark": {
+      "background": "oklch(0.14 0.01 270)",
+      "foreground": "oklch(1 0 0)",
+      "card": "color-mix(in oklab, white 5%, transparent)",
+      "card-foreground": "oklch(1 0 0)",
+      "popover": "oklch(0.2 0.03 270 / 0.9)",
+      "popover-foreground": "oklch(1 0 0)",
+      "primary": "oklch(1 0 0)",
+      "primary-foreground": "oklch(0.141 0.005 285.823)",
+      "secondary": "oklch(0.274 0.006 286.033)",
+      "secondary-foreground": "oklch(1 0 0)",
+      "muted": "color-mix(in oklab, white 6%, transparent)",
+      "muted-foreground": "oklch(0.705 0.015 286.067)",
+      "accent": "color-mix(in oklab, white 10%, transparent)",
+      "accent-foreground": "oklch(1 0 0)",
+      "destructive": "oklch(0.704 0.191 22.216)",
+      "border": "color-mix(in oklab, var(--foreground) 7.5%, transparent)",
+      "input": "color-mix(in oklab, var(--foreground) 10%, transparent)",
+      "ring": "oklch(0.871 0.006 286.286)",
+      "glass": "color-mix(in oklab, white 6%, transparent)",
+      "glass-strong": "oklch(0.2 0.03 270 / 0.82)",
+      "glass-border": "color-mix(in oklab, white 10%, transparent)",
+      "glass-input": "color-mix(in oklab, white 5%, transparent)",
+      "glass-shadow": "inset 0 1px 0 rgb(255 255 255 / 0.06), 0 16px 40px -20px rgb(0 0 0 / 0.7)",
+      "glass-popover-shadow": "inset 0 1px 0 rgb(255 255 255 / 0.08), 0 24px 56px -16px rgb(0 0 0 / 0.75)",
+      "glossy-shadow": "inset 0 -1px 0 rgb(0 0 0 / 0.12), 0 6px 18px -8px rgb(0 0 0 / 0.8)",
+      "aurora": "radial-gradient(42% 45% at 8% 4%, oklch(0.36 0.035 230 / 0.35), transparent 70%), radial-gradient(40% 48% at 92% 14%, oklch(0.34 0.035 300 / 0.3), transparent 70%), radial-gradient(48% 40% at 50% 100%, oklch(0.3 0.025 170 / 0.25), transparent 70%)"
+    }
+  },
+  "css": {
+    "@utility aurora": {
+      "background": "var(--aurora)"
+    },
+    "@utility glass": {
+      "background-color": "var(--glass)",
+      "border": "1px solid var(--glass-border)",
+      "backdrop-filter": "blur(16px) saturate(160%)",
+      "--tw-shadow": "var(--glass-shadow)",
+      "box-shadow": "var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow)"
+    },
+    "@utility glass-popover": {
+      "background-color": "var(--glass-strong)",
+      "border": "1px solid var(--glass-border)",
+      "backdrop-filter": "blur(24px) saturate(180%)",
+      "--tw-shadow": "var(--glass-popover-shadow)",
+      "box-shadow": "var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow)"
+    },
+    "@utility shadow-glossy": {
+      "--tw-shadow": "var(--glossy-shadow)",
+      "box-shadow": "var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow)"
+    },
+    "@layer base": {
+      ":is([data-slot=popover-content], [data-slot=hover-card-content], [data-slot=select-content], [data-slot=combobox-content], [data-slot=dialog-content], [data-slot=alert-dialog-content], [data-slot=sheet-content], [data-slot=drawer-content], [data-slot=navigation-menu-viewport], [data-slot=command]):not(.glass-popover)": {
+        "backdrop-filter": "blur(24px) saturate(180%)"
+      },
+      ":is([data-slot=dropdown-menu-content], [data-slot=dropdown-menu-sub-content], [data-slot=context-menu-content], [data-slot=context-menu-sub-content], [data-slot=menubar-content], [data-slot=menubar-sub-content]):not(.glass-popover)": {
+        "position": "relative",
+        "isolation": "isolate"
+      },
+      ":is([data-slot=dropdown-menu-content], [data-slot=dropdown-menu-sub-content], [data-slot=context-menu-content], [data-slot=context-menu-sub-content], [data-slot=menubar-content], [data-slot=menubar-sub-content]):not(.glass-popover)::before": {
+        "content": "\"\"",
+        "position": "absolute",
+        "inset": "0",
+        "z-index": "-1",
+        "border-radius": "inherit",
+        "pointer-events": "none",
+        "backdrop-filter": "blur(24px) saturate(180%)"
+      }
+    }
+  },
+  "meta": {
+    "tier": "free"
+  }
+}
