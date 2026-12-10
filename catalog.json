@@ -7266,6 +7266,40 @@
       ]
     },
     {
+      "name": "blocks-box-ink-art",
+      "kind": "illustration",
+      "category": "product",
+      "title": "Blocks delivered",
+      "description": "Ink: an open box with a sign-in card and a settings panel sticking out, >_ on its front.",
+      "version": "1.0.0",
+      "install": "@authui/blocks-box-ink-art",
+      "presets": [
+        {
+          "id": null,
+          "default": true,
+          "dependencies": [],
+          "registryDependencies": [],
+          "files": [
+            {
+              "target": "components/authui/illustrations/blocks-box-ink-art.tsx",
+              "type": "registry:component",
+              "path": "components/authui/illustrations/blocks-box-ink-art.tsx"
+            },
+            {
+              "target": "components/authui/illustrations/scene-parts.tsx",
+              "type": "registry:component",
+              "path": "components/authui/illustrations/scene-parts.tsx"
+            },
+            {
+              "target": "components/authui/illustrations/two-factor-settings-ink-parts.tsx",
+              "type": "registry:component",
+              "path": "components/authui/illustrations/two-factor-settings-ink-parts.tsx"
+            }
+          ]
+        }
+      ]
+    },
+    {
       "name": "broken-link-ink-art",
       "kind": "illustration",
       "category": "account",
