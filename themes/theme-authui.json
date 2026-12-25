@@ -1,0 +1,68 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "theme-authui",
+  "type": "registry:theme",
+  "title": "AuthUI",
+  "description": "Warm paper, white surfaces and an ink primary, with blue for links and focus. Adds the text-link color.",
+  "cssVars": {
+    "theme": {
+      "color-link": "var(--link)"
+    },
+    "light": {
+      "radius": "0.625rem",
+      "background": "#f7f7f5",
+      "foreground": "#191812",
+      "card": "#ffffff",
+      "card-foreground": "#191812",
+      "popover": "#ffffff",
+      "popover-foreground": "#191812",
+      "primary": "#191812",
+      "primary-foreground": "#ffffff",
+      "secondary": "#ececea",
+      "secondary-foreground": "#191812",
+      "muted": "#f4f4f1",
+      "muted-foreground": "#6b6a64",
+      "accent": "#f4f4f1",
+      "accent-foreground": "#191812",
+      "destructive": "#d92d20",
+      "border": "#e7e7e5",
+      "input": "#e7e7e5",
+      "ring": "#3859ff",
+      "link": "#3859ff",
+      "chart-1": "#3859ff",
+      "chart-2": "#7a5af0",
+      "chart-3": "#0ca678",
+      "chart-4": "#f59f00",
+      "chart-5": "#d6336c"
+    },
+    "dark": {
+      "background": "#161616",
+      "foreground": "#ececea",
+      "card": "#2c2c2c",
+      "card-foreground": "#ececea",
+      "popover": "#2c2c2c",
+      "popover-foreground": "#ececea",
+      "primary": "#ececea",
+      "primary-foreground": "#191812",
+      "secondary": "#444444",
+      "secondary-foreground": "#ececea",
+      "muted": "#383838",
+      "muted-foreground": "#a8a8a3",
+      "accent": "#383838",
+      "accent-foreground": "#ececea",
+      "destructive": "#f87171",
+      "border": "#3e3e3e",
+      "input": "#4a4a4a",
+      "ring": "#6e87ff",
+      "link": "#8ea2ff",
+      "chart-1": "#8ea2ff",
+      "chart-2": "#9775fa",
+      "chart-3": "#38d9a9",
+      "chart-4": "#fcc419",
+      "chart-5": "#f06595"
+    }
+  },
+  "meta": {
+    "tier": "free"
+  }
+}

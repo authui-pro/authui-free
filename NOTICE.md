@@ -2,7 +2,7 @@
 
 ## shadcn/ui themes
 
-The themes in `themes/` other than `theme-frost` are shadcn/ui's base colors and accents
+The themes in `themes/` other than `theme-authui` and `theme-frost` are shadcn/ui's base colors and accents
 ([shadcn-ui/ui](https://github.com/shadcn-ui/ui), `apps/v4/registry/themes.ts`), used under the
 MIT License:
 

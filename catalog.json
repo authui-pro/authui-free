@@ -28464,6 +28464,11 @@
       "path": "themes/theme-amber.json"
     },
     {
+      "name": "theme-authui",
+      "title": "AuthUI",
+      "path": "themes/theme-authui.json"
+    },
+    {
       "name": "theme-blue",
       "title": "Blue",
       "path": "themes/theme-blue.json"

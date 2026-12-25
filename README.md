@@ -1,7 +1,7 @@
 # AuthUI · free items
 
 Source of every named React preset of the free [AuthUI](https://authui.pro) registry, `@authui`:
-99 blocks, 1 page, 161 illustrations and 25 themes, under the
+99 blocks, 1 page, 161 illustrations and 26 themes, under the
 MIT License. Icons are written for [Lucide](https://lucide.dev). Any other setup (`@authui/<item>~…`)
 is generated on request by the registry.
 
